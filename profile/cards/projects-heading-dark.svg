@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 84" width="1280" height="84" role="img" aria-label="Projects">
+<style>@font-face{font-family:J;src:url(data:font/woff2;base64,d09GMgABAAAAAASQABAAAAAACIgAAAQ0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAZBEICoVohHMLGgABNgIkAzAEIAWEKAcgDAcb5QZRVFFqyL4osN3RwMhaZSsb42CK4o41zQ2Xp6jGPJwKJx11oat3E9HHfuje+xBgEDJCAqoIm4mxUXU1tppQOVKd6sjC/+hcP2nhcQkuQa0m75EUlSqepmavhJPNREYR2VCb7nw73xAe3m7v3xVpklhrAR+FJWFbGicSecptv/8B8mHnf2HZ/3/v9N3/256PKZplHI35x7LWsKLJawMFmk+KonQB5htLP0bWCUCWBewM9PXJ25EIRgGlRCt6QyIYtioZMi+NagjSwn8gGLYvBwoejTxo1gOhQFnflrt40lFP6YGzeHVWvKgAxRDHNv7C6QTgq01s/fNvmuZP0Sbk/TZHDbWITQEiBhVmodiFXruNRXB/0i5kQsziakTFJEBQkD5P5KMaQKHBLI4wyuIamAQcsTa1Ypg5eLGphvzi/v/trksuOuuUE4WzSSSZAKNgMc3+IqNc+x7aqKQu2SezQ9alJmKhkaGxxVHBeAC+b2YG7ulpDEM5bHIO2TLLa+i9s7OIMDfXsUyDXZzE9o6DzRNycCoNJ9WAzAwIblWOJZFdI/P3TgOdBum5CMLBkBDu5mmM7FqJ0AIH75+0IACHEfWWrhjA2sgyQpOKnxnBA2N88JVIWyQQ7N5P8OwzjA28YCNPhZqt81iI7loqgLsIbmEY3Yzj8LD3FbLlNb7vJWx+oV78WWMTSowqSspYhTXbMrZtk1CUREqRkm1QOlRp4Yn6ycOUqM/Cq2Q2WFGDq+Q+X7wsOSJZEfPvl7hQwwYrFA6pTAJhX8VhUtibJFWVjEA4JGlUlyjHZKWHvU68akN7iipDISdlUgWpTPgLOu6b9oqXxJc/Mk1cZoPfAoWDlQxf2EcepIS9LFlZsOilDpLCvg+g6hW/kB6UPReLhmQHpcOw5djsiUSFoamzSW9x9WV7k+W3hMLbsi6IH5Trs3mU0iULzy8sj0snPjysxnQh7bW1jcZ2OkdraQ4kXeKR3JzSqxmpPYO1eHewtrGuxaKzgK2ho60u/7Tx9DnXuTnjXL5UfNIIhY+Zx9OI45nWiRJpxwHNgQ5AIIzoIQgAqNcaM9GEQgCgIi69WzTXF6b4H9RwfgCwNHnzLADA0uL4n8vXskvP+caEXoHw9/HVgGJ1cQSEQ4zWiU4f1NLmbnWZscRQ/kyAb4JRzw16qZ9rs0ZhxDONdEP46GdujGNPjGXcC2PjhK+7xcbOMq2hd6ikLIzaZqGTzsOEdPjVTsJwy8uN5lGHRXOxYzQxM7Eb5KZjZmdlw6pnxqL40ew8BjTx8vAqpoOW8AOV3b0EnhI85crTyZGrR5HPB+2ElR3nQvOP4AjZmqhU8fLZxH+CHIGnzA8R1DVkbmWud6mVn5eDGYNFIA1i2Xj5DSDksWGxfAbIlCplZceyGWRUguHlVrrCsKVnz+TjcOz7Hx4QhW9j7XEPAAAAAA==) format("woff2")}text{font-family:J,monospace}
+.pop,.drop,.flip,.fade{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop 12s ease-out infinite both}
+.drop{animation:drop 12s cubic-bezier(.3,1.4,.6,1) infinite both}
+.flip{animation:flip 12s ease-out infinite both}
+.fade{animation:fade 12s ease-out infinite both}
+.draw{stroke-dasharray:1;animation:draw 12s ease-in-out infinite both}
+.sweep{opacity:0;animation:sweep 12s ease-in-out infinite both}
+.lit{opacity:0;animation:lit 12s ease-out infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1.12)}6%,84%{opacity:1;transform:scale(1)}89%,100%{opacity:0;transform:scale(.2)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-60px)}6%,84%{opacity:1;transform:translateY(0)}89%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleY(0)}5%,84%{opacity:1;transform:scaleY(1)}89%,100%{opacity:0;transform:scaleY(0)}}
+@keyframes fade{0%{opacity:0}5%,84%{opacity:1}89%,100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:1}22%,84%{stroke-dashoffset:0}89%,100%{stroke-dashoffset:1}}
+@keyframes sweep{0%,3%{opacity:0}6%{opacity:.55}11%,100%{opacity:0}}
+@keyframes lit{0%{opacity:0}3%,70%{opacity:1}76%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1278" height="82" rx="18" fill="#0F0D09" stroke="#2D2716" stroke-width="2"/><rect x="36" y="31" width="22" height="22" rx="4.84" fill="#4A3A12" class="pop" style="animation-delay:0s"/><rect x="64" y="31" width="22" height="22" rx="4.84" fill="#80621A" class="pop" style="animation-delay:0.2s"/><rect x="92" y="31" width="22" height="22" rx="4.84" fill="#C9A227" class="pop" style="animation-delay:0.4s"/><rect x="120" y="31" width="22" height="22" rx="4.84" fill="#F3D568" class="pop" style="animation-delay:0.6s"/><text x="164" y="52" font-size="26" fill="#F8F1DC" >Projects</text></svg>
