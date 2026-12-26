@@ -1,0 +1,135 @@
+{
+  "username": "msacreativesfew",
+  "name": "MSA CREATIVES",
+  "role": "Full-stack web development and digital agency",
+  "location": "Islamabad, Pakistan",
+  "photo": "profile/photo.jpg",
+  "about": [
+    {
+      "when": "now",
+      "message": "building NoorTime, an Islamic companion app"
+    },
+    {
+      "when": "project",
+      "message": "JurisLens: AI checks for cross-border compliance"
+    },
+    {
+      "when": "project",
+      "message": "ScreenCraft: a free screen recorder"
+    },
+    {
+      "when": "origin",
+      "message": "run MSA Creatives, a full-stack web and digital agency"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "React Native",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "Vite",
+    "Tailwind CSS",
+    "Three.js",
+    "GSAP",
+    "Electron",
+    "Expo",
+    "Python",
+    "Git",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "name": "NoorTime",
+      "link": "https://github.com/msacreativesfew/NOORTIME",
+      "description": "Islamic companion app, currently in development.",
+      "language": "",
+      "tags": [
+        "react-native",
+        "expo"
+      ]
+    },
+    {
+      "name": "JurisLens",
+      "link": "https://github.com/msacreativesfew/Juris-lens",
+      "description": "Visual regulatory compliance workspace powered by AI.",
+      "language": "TypeScript",
+      "tags": [
+        "react",
+        "gemini"
+      ]
+    },
+    {
+      "name": "Web GIS",
+      "link": "https://github.com/msacreativesfew/web-gis",
+      "description": "A web GIS portal built with Next.js.",
+      "language": "TypeScript",
+      "tags": [
+        "gis",
+        "next.js"
+      ]
+    },
+    {
+      "name": "ScreenCraft",
+      "link": "https://github.com/msacreativesfew/screencraft-release",
+      "description": "Free screen recorder with 4K, 120 FPS capture.",
+      "language": "",
+      "tags": [
+        "4k",
+        "recorder"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "url": "https://msa-creatives.vercel.app"
+    },
+    {
+      "label": "GitHub",
+      "icon": "GitHub",
+      "url": "https://github.com/msacreativesfew"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/msa-creatives-5942b4386"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:msa.creatives.in@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF7EC",
+      "border": "#E8DDBD",
+      "text": "#1C1606",
+      "muted": "#75684A",
+      "ramp": [
+        "#F0E8D2",
+        "#E8D393",
+        "#D3AE45",
+        "#A8831B",
+        "#6E540C"
+      ]
+    },
+    "dark": {
+      "card": "#0F0D09",
+      "border": "#2D2716",
+      "text": "#F8F1DC",
+      "muted": "#A89C7C",
+      "ramp": [
+        "#1F1B10",
+        "#4A3A12",
+        "#80621A",
+        "#C9A227",
+        "#F3D568"
+      ]
+    }
+  }
+}

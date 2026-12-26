@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**msacreativesfew/msacreativesfew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Made by profile/render.mjs. Edit profile/config.json, not this file. -->
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="MSA CREATIVES, Full-stack web development and digital agency Islamabad, Pakistan" src="profile/cards/header-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="About: building NoorTime, an Islamic companion app; JurisLens: AI checks for cross-border compliance; ScreenCraft: a free screen recorder; run MSA Creatives, a full-stack web and digital agency" src="profile/cards/about-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Stack: JavaScript, TypeScript, React, React Native, Next.js, Node.js, Express, Vite, Tailwind CSS, Three.js, GSAP, Electron, Expo, Python, Git, Vercel" src="profile/cards/stack-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats" src="profile/cards/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Most used languages" src="profile/cards/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contribution graph and streaks" src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Projects" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
+<a href="https://github.com/msacreativesfew/NOORTIME"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-noortime-dark.svg"><img alt="NoorTime: Islamic companion app, currently in development." src="profile/cards/project-noortime-light.svg" width="49%"></picture></a> <a href="https://github.com/msacreativesfew/Juris-lens"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-jurislens-dark.svg"><img alt="JurisLens: Visual regulatory compliance workspace powered by AI." src="profile/cards/project-jurislens-light.svg" width="49%"></picture></a>
+<a href="https://github.com/msacreativesfew/web-gis"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-web-gis-dark.svg"><img alt="Web GIS: A web GIS portal built with Next.js." src="profile/cards/project-web-gis-light.svg" width="49%"></picture></a> <a href="https://github.com/msacreativesfew/screencraft-release"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-screencraft-dark.svg"><img alt="ScreenCraft: Free screen recorder with 4K, 120 FPS capture." src="profile/cards/project-screencraft-light.svg" width="49%"></picture></a>
+<a href="https://msa-creatives.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img alt="Portfolio" src="profile/cards/link-portfolio-light.svg" width="23%"></picture></a> <a href="https://github.com/msacreativesfew"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a> <a href="https://linkedin.com/in/msa-creatives-5942b4386"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-light.svg" width="23%"></picture></a> <a href="mailto:msa.creatives.in@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img alt="Email" src="profile/cards/link-email-light.svg" width="23%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main: Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
+</p>
