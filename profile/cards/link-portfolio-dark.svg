@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 92" width="316" height="92" role="img" aria-label="Portfolio">
+<style>@font-face{font-family:J;src:url(data:font/woff2;base64,d09GMgABAAAAAAP4ABAAAAAACAAAAAOcAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoQcg0ILGgABNgIkAzAEIAWEKAcgDAcbdAbILgps1zQhbkVqFFfneJgvbWvGw//b9f0+t7p79as7oDKAEVmjT6SjqN43MmZGKjgb/Pyae7gk/4jajYnLif9D4/oSVqleTRuJSv77l+U/LEAV5vvEvdP/2gRTsCzTsrl0DRpj0FhAEWwcG4sCi5ZFi7Iusgi4YXoJg3HpqgS6AJJCCKFQCE0dQqA0RIeiZStMLqjUgDNAoDQNobjn8+i8OOagHrFxvRFBNWcIZkyK8y5MMlCJQGgA2vaWtPv2Rtoa/2mS6rQVWBvPj91mYxFIdHAEw99kzRIALxkBFydPv0dxMqaMgKJ7v/yQNC59ghHKhNCW0Ecxxii+8nAOF+Hsy+JMUXehj1KFkKIHQCBBNOM/4hXSVoCEAn2UCPRRaivQS6MSyQg2GSQGT4LPoJ5z5hcPu8sdWvTb3OLmAiLEM/fvDrqAAUCJ2/BUGX1Am0ZKfUl+VIHo2tGn7N6rW7/etbmZO99/35H33ivLVOTOD+PoB2WZizJyHP0wZ2X9AFmZcrTkd01Z1/qDDyKPbxx5Pmf7pHig9sNVJNS8ufPdivudsn6L5b2dm1neeLTLTtlmTV3r+dYceeXoIzk7t37BVr1IbuF5R57b+MmfK89aWE6oiJVkdkGbH3X8+KwlxPIKsbOc9359V3XXtuVeq+ly771Dfh209b/6pLau+qweqHr+PFw5nmocHjXO/j1WjZhD891XlbH2sv1zC9GdwpLpkeTcboErQhQWT4+eiiqy9DL7mjnPzpzxO+ea2a85NC5HtqFtvzlg9mWY6ADfsXY3ffr9nB2QW+u060cuqtvuPO/OD6sPJ85eOquMnRh90/ARJ6PDd0cMP5HGKUVL7pEvbAWsA2lK0c08JJBmNM579ej3e7rP+79dFD/Bp+/cdwfY/ZO3/jnX2LS1+AEtCQRP2pS29jAe0EURx9clbRWQcGGF145OWJDBzDcBvhTo4nptj2mttV8hIasVotGB53yTs8IkD6ykm4dYhTmExkY/q2kQD7NlgsmUoItROZrUfuhOLX9tD9VYj8eK4+hhcQxSkllaCknB8kojZeVgBmkYQRJH4sjMeBzexHjCI0aQJT33IrMmzZoxk/bOGgPC2npwjJelYMRJM4yI86NKFZ7gkHSDADJr2jcjrhrSVaxltpHiACUtObdwhwLL4W9oRYbXNGNCqXDVlClZZO/rFAmTknisqR06nbq7d0QJR9iZzAJB8jPFxRk3rgYAAAA=) format("woff2")}text{font-family:J,monospace}
+.pop,.drop,.flip,.fade{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop 12s ease-out infinite both}
+.drop{animation:drop 12s cubic-bezier(.3,1.4,.6,1) infinite both}
+.flip{animation:flip 12s ease-out infinite both}
+.fade{animation:fade 12s ease-out infinite both}
+.draw{stroke-dasharray:1;animation:draw 12s ease-in-out infinite both}
+.sweep{opacity:0;animation:sweep 12s ease-in-out infinite both}
+.lit{opacity:0;animation:lit 12s ease-out infinite both}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1.12)}6%,84%{opacity:1;transform:scale(1)}89%,100%{opacity:0;transform:scale(.2)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-60px)}6%,84%{opacity:1;transform:translateY(0)}89%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleY(0)}5%,84%{opacity:1;transform:scaleY(1)}89%,100%{opacity:0;transform:scaleY(0)}}
+@keyframes fade{0%{opacity:0}5%,84%{opacity:1}89%,100%{opacity:0}}
+@keyframes draw{0%{stroke-dashoffset:1}22%,84%{stroke-dashoffset:0}89%,100%{stroke-dashoffset:1}}
+@keyframes sweep{0%,3%{opacity:0}6%{opacity:.55}11%,100%{opacity:0}}
+@keyframes lit{0%{opacity:0}3%,70%{opacity:1}76%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="314" height="90" rx="18" fill="#0F0D09" stroke="#2D2716" stroke-width="2"/><g class="pop" style="animation-delay:0.2s"><g transform="translate(40 29) scale(1.42)" fill="none" stroke="#F3D568" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c6 6 6 12 0 18M12 3c-6 6-6 12 0 18"/></g></g><g class="fade" style="animation-delay:0.5s"><text x="92" y="54" font-size="24" fill="#F8F1DC" >Portfolio</text></g><rect x="252" y="40" width="11" height="11" rx="2.42" fill="#80621A" class="pop" style="animation-delay:0.8s"/><rect x="268" y="40" width="11" height="11" rx="2.42" fill="#C9A227" class="pop" style="animation-delay:1s"/><rect x="284" y="40" width="11" height="11" rx="2.42" fill="#F3D568" class="pop" style="animation-delay:1.2s"/></svg>
